@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="07d770ec-d422-46cc-bb3c-c6db71dc601e" name="MBESNP">
+        <fileTransfer accessType="SFTP" host="10.28.16.76" port="30166" sshConfigId="fbecf548-fce5-4d40-bf55-1ee33ddcd109" sshConfig="root@10.28.16.76:30166 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
